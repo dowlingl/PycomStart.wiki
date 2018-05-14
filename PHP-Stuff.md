@@ -21,6 +21,6 @@ php interactive prompt shown: `php > `
 
 `php >`
 
-PHP should now be installed with and CLI for testing and immediate action.
+PHP should now be installed with a CLI for testing and immediate action.
 
 
