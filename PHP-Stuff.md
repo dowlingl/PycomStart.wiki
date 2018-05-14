@@ -21,6 +21,6 @@ php interactive prompt shown: `php > `
 
 `php >`
 
-
+PHP should now be inatalled with and CLI for testing and immediate action.
 
 
